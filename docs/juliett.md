@@ -2,8 +2,8 @@
 
 **Team:** Saimon Hasan · Anthony Guerrero · Sean Clary
 **Length:** 10 minutes max
-**Live site:** https://saimon-hasan.github.io/app-cavoon/
-**Repo:** https://github.com/saimon-hasan/app-cavoon
+**Live site:** https://saimon-hasan.github.io/app-caavon/
+**Repo:** https://github.com/saimon-hasan/app-caavon
 
 ## Before the demo (10 min before)
 
@@ -12,8 +12,8 @@
 - [ ] Start the mobile app (`cd mobile && npm start`) and have the QR code ready on a second screen or tab
 - [ ] Open these tabs, in order:
   1. Live site home page
-  2. Issue #4: https://github.com/saimon-hasan/app-cavoon/issues/4
-  3. PR #5: https://github.com/saimon-hasan/app-cavoon/pull/5
+  2. Issue #4: https://github.com/saimon-hasan/app-caavon/issues/4
+  3. PR #5: https://github.com/saimon-hasan/app-caavon/pull/5
   4. Mobile architecture: `mobile/docs/architecture.md`
   5. Mobile tests: `mobile/tests/bag.test.ts`
 - [ ] Backup ready (see "Backup plan" below)

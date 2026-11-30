@@ -1,6 +1,6 @@
 # Caavon.com
 
-**Mobile app:** [Setup and source](mobile/README.md) · [Preview](mobile/docs/preview.png) · [Demo walkthrough](mobile/docs/demo.md)
+**Mobile app:** [Setup and source](../mobile/README.md) · [Preview](../mobile/docs/preview.png) · [Demo walkthrough](../mobile/docs/demo.md)
 
 ## A Study in Simplicity
 
@@ -70,9 +70,9 @@ The project is planned as a clothing e-commerce website. The team still needs to
 | Link | URL | What it’s for |
 |---|---|---|
 | Website | [caavon.com](https://caavon.com) | Customer-facing store; confirm this is the correct live URL |
-| GitHub repository | [saimon-hasan/app-cavoon](https://github.com/saimon-hasan/app-cavoon) | Project code and files |
-| Project board |[Milestones](https://github.com/saimon-hasan/app-cavoon/milestones) | Tasks, issues, and milestones |
-| Development site | [Dev-test](https://github.com/saimon-hasan/app-cavoon/tree/Dev-test) | Version used for testing |
+| GitHub repository | [saimon-hasan/app-caavon](https://github.com/saimon-hasan/app-caavon) | Project code and files |
+| Project board |[Milestones](https://github.com/saimon-hasan/app-caavon/milestones) | Tasks, issues, and milestones |
+| Development site | [Dev-test](https://github.com/saimon-hasan/app-caavon/tree/Dev-test) | Version used for testing |
 
 ### First backlog tasks
 
