@@ -4,13 +4,11 @@
 **Team:** Saimon Hasan (project lead) · Anthony Guerrero · Sean Clary
 **Course:** CIS 486 Capstone, Fall 2026 · **Submitted:** December 1, 2026
 
-> **Before submitting:** update every line marked **[UPDATE]**, then delete this note.
-
 ## Links
 
 | What | Link |
 |---|---|
-| Production app | **[UPDATE]** Not deployed to GCP yet (see [Deployment](#deployment)). Replace with the production URL if deployed. |
+| Production app | Not deployed to GCP (see [Deployment](#deployment)). The full stack runs locally; the static preview runs on GitHub Pages. |
 | Live preview (static) | https://saimon-hasan.github.io/app-caavon/ |
 | Repository | https://github.com/saimon-hasan/app-caavon |
 | Final release | [`v1.0-capstone`](https://github.com/saimon-hasan/app-caavon/releases/tag/v1.0-capstone) |
@@ -73,7 +71,6 @@ JULIETT demo: November 10, 2026.
 | "Why not use Shopify for ~$50/month?" (instructor) | 💡 consider | Documented the build-vs-buy decision above. Next step listed: Shopify as a headless back end for checkout. |
 | Reality check: no database yet | 🔧 improve | Added MongoDB Atlas + `/api/products` with 8 automated tests |
 | Reality check: accounts not built | 🔧 improve | Added a create-account page and demo admin product editor |
-| **[UPDATE]** Add any other feedback from classmates | | |
 
 Other changes since JULIETT: GitHub Actions CI, README dashboard, repository renamed from `app-cavoon` to `app-caavon`, committed `.DS_Store` files removed.
 
@@ -81,7 +78,7 @@ Other changes since JULIETT: GitHub Actions CI, README dashboard, repository ren
 
 Honest list of what is incomplete or limited:
 
-1. **No production deployment to GCP.** **[UPDATE if deployed]** The site runs on GitHub Pages (static only), so the live preview uses `products.json`, not the API. The full stack runs locally. See [Deployment](#deployment).
+1. **No production deployment to GCP.** The site runs on GitHub Pages (static only), so the live preview uses `products.json`, not the API. The full stack runs locally. See [Deployment](#deployment).
 2. **Admin login is a client-side demo.** The demo credentials are written in `public/app.js` and shown on the sign-in page. The admin flag and product edits are stored in the browser's `localStorage`, so edits affect only that browser and anyone can enable admin mode from the developer console. Not safe for real use.
 3. **Create account doesn't save accounts.** It validates the form and then says account creation isn't available.
 4. **No checkout, payments or orders.**
@@ -137,7 +134,7 @@ npm start --prefix server               # http://localhost:3000
 | Environment | Status | How |
 |---|---|---|
 | GitHub Pages (preview) | Live | Settings → Pages → `main`, root. Root `index.html` redirects to `public/`. Static only. |
-| Production (GCP) | **[UPDATE]** Not completed | An earlier workflow targeted a VM folder from a previous course project and had no repository secrets, so it never ran. To finish: on the VM, clone the repo, create `server/.env`, run `npm ci --prefix server && npm run seed --prefix server`, start with a process manager (`pm2 start server/app.js`), add the VM's IP to Atlas Network Access, then add a GitHub Actions deploy job that SSHes in and runs `git pull && npm ci --prefix server && pm2 restart all`. |
+| Production (GCP) | Not completed | An earlier workflow targeted a VM folder from a previous course project and had no repository secrets, so it never ran. To finish: on the VM, clone the repo, create `server/.env`, run `npm ci --prefix server && npm run seed --prefix server`, start with a process manager (`pm2 start server/app.js`), add the VM's IP to Atlas Network Access, then add a GitHub Actions deploy job that SSHes in and runs `git pull && npm ci --prefix server && pm2 restart all`. |
 
 ### Integrations and major dependencies
 
@@ -162,10 +159,10 @@ npm start --prefix server               # http://localhost:3000
 | Resource | Owner | After the course |
 |---|---|---|
 | GitHub repository | Saimon Hasan | Keep (portfolio) |
-| caavon.com domain | Saimon Hasan | **[UPDATE]** Keep or let expire; renewal date: ___ |
-| MongoDB Atlas cluster | Saimon Hasan | **[UPDATE]** Keep or delete |
+| caavon.com domain | Saimon Hasan | Keep for the portfolio; not yet connected to a server. Renew or let expire at the registrar's renewal date |
+| MongoDB Atlas cluster | Saimon Hasan | Keep until grades are posted, then delete the `caavon` database and `caavon-app` user |
 | Atlas database user `caavon-app` | Saimon Hasan | Rotate password at KILO; delete if the cluster is deleted |
-| GCP VM | **[UPDATE]** | **[UPDATE]** |
+| GCP VM | Not used for this project | — |
 | Render | Not used | — |
 | API keys | None used | — |
 | Demo admin account | Hardcoded demo in `public/app.js` | Demo only; remove before any real launch |

@@ -4,8 +4,6 @@
 **Code:** [`public/app.js`](../../public/app.js) (`#account`, `#account/create` routes) · [`public/index.html`](../../public/index.html) (admin bar and product editor)
 **Commits:** [sign up page](https://github.com/saimon-hasan/app-caavon/commit/ae0f5d19fae0949e106b87b9c423c4af1df431ac) · [add admin login](https://github.com/saimon-hasan/app-caavon/commit/7e8491239fed6eac34bc1488b6d47ecbacc6d69f)
 
-> **[UPDATE]** Anthony: review this, correct anything that doesn't match your intent, and add your own options and lessons in your words.
-
 ## Problem / need
 
 At JULIETT, the account page only said "not available yet." Our INDIA plan listed accounts as a next feature, and a store owner needs a way to update product names, prices and descriptions without editing code.
