@@ -8,6 +8,9 @@
     try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
     catch { return fallback; }
   };
+  const productEditsKey = 'caavon-product-edits';
+  const adminSessionKey = 'caavon-admin-session';
+  const demoAdmin = { email: 'admin@caavon.com', password: 'caavon2026' };
   const savedFavorites = read('caavon-favorites', []);
   const favorites = new Set(Array.isArray(savedFavorites) ? savedFavorites : []);
   const savedBag = read('caavon-bag', []);
@@ -97,6 +100,7 @@
             <p class="eyebrow">Welcome back</p>
             <h1>Sign in</h1>
             <p>Sign in to access your CAAVON account.</p>
+            <p class="form-hint">Demo admin credentials: <strong>admin@caavon.com</strong> / <strong>caavon2026</strong></p>
             <form id="login-form">
               <div class="form-group">
                 <label for="login-email">Email address</label>
@@ -107,9 +111,41 @@
                 <input id="login-password" name="password" type="password" autocomplete="current-password" required>
               </div>
               <button class="btn-primary" type="submit">Sign in</button>
+              <button class="btn-secondary" type="button" onclick="location.hash='#account/create'">Create account</button>
               <p id="login-message" class="form-hint" role="status" aria-live="polite"></p>
             </form>
             <a href="#shop/all">Continue shopping</a>
+          </div>
+        </div>
+      </section>`;
+    } else if (route === 'account/create') {
+      main.innerHTML = `<section class="auth-section">
+        <div class="auth-container auth-container-wide">
+          <div class="auth-content">
+            <p class="eyebrow">Join CAAVON</p>
+            <h1>Create account</h1>
+            <p>Create an account for a more personal shopping experience.</p>
+            <form id="create-account-form">
+              <div class="form-group">
+                <label for="create-name">Full name</label>
+                <input id="create-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="create-email">Email address</label>
+                <input id="create-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="create-password">Password</label>
+                <input id="create-password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+              </div>
+              <div class="form-group">
+                <label for="create-password-confirm">Confirm password</label>
+                <input id="create-password-confirm" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required>
+              </div>
+              <button class="btn-primary" type="submit">Create account</button>
+              <p id="create-account-message" class="form-hint" role="status" aria-live="polite"></p>
+            </form>
+            <a href="#account">Already have an account? Sign in</a>
           </div>
         </div>
       </section>`;
@@ -131,11 +167,37 @@
   });
   main.addEventListener('submit', event => {
     const form = event.target;
+    if (form.id === 'create-account-form') {
+      event.preventDefault();
+      const values = new FormData(form);
+      const password = values.get('password');
+      const confirmation = values.get('confirmPassword');
+      const message = document.getElementById('create-account-message');
+      if (password !== confirmation) {
+        if (message) message.textContent = 'Passwords do not match.';
+        document.getElementById('create-password-confirm').focus();
+        return;
+      }
+      if (message) message.textContent = 'Account creation is not available yet. No information was sent or saved.';
+      return;
+    }
     // Sign-in is a demo: stop the browser from submitting (and putting the password in the URL).
     if (form.id === 'login-form') {
       event.preventDefault();
+      const values = new FormData(form);
       const message = document.getElementById('login-message');
-      if (message) message.textContent = 'Sign-in is not available yet. Nothing was sent or saved.';
+      const email = String(values.get('email') || '').trim().toLowerCase();
+      const password = String(values.get('password') || '');
+      if (email !== demoAdmin.email || password !== demoAdmin.password) {
+        if (message) message.textContent = 'Email or password is incorrect.';
+        return;
+      }
+      try {
+        localStorage.setItem(adminSessionKey, 'true');
+        location.hash = '#home';
+      } catch {
+        if (message) message.textContent = 'Could not start the demo admin session. Enable browser storage and try again.';
+      }
       return;
     }
     if (form.id !== 'add-to-bag') return;
@@ -147,13 +209,30 @@
     persist();
     announce('Added to your bag.');
   });
+  // Prefer the MongoDB-backed API. Fall back to the static file when there is
+  // no server (GitHub Pages) or the server runs without a database.
+  async function loadCatalog() {
+    try {
+      const response = await fetch('api/products');
+      if (response.ok) {
+        const data = await response.json();
+        if (Array.isArray(data) && data.length) {
+          console.info(`Loaded ${data.length} products from the API (MongoDB).`);
+          return data;
+        }
+      }
+    } catch { /* No API available: use the static catalog. */ }
+    const response = await fetch('products.json');
+    if (!response.ok) throw new Error(`products.json returned HTTP ${response.status}`);
+    const data = await response.json();
+    console.info(`Loaded ${Array.isArray(data) ? data.length : 0} products from products.json.`);
+    return data;
+  }
   async function init() {
     main.innerHTML = '<p role="status">Loading products…</p>';
     try {
-      const response = await fetch('products.json');
-      if (!response.ok) throw new Error(`products.json returned HTTP ${response.status}`);
-      const data = await response.json();
-      if (!Array.isArray(data)) throw new Error('products.json must contain an array of products.');
+      const data = await loadCatalog();
+      if (!Array.isArray(data)) throw new Error('The product catalog must be an array of products.');
       const ids = new Set();
       for (const product of data) {
         if (!product || typeof product.id !== 'string' || ids.has(product.id) || typeof product.name !== 'string' || typeof product.price !== 'number' || !Number.isFinite(product.price) || product.price < 0 || !Array.isArray(product.images) || !product.images.length || !Array.isArray(product.sizes) || !Array.isArray(product.colors) || !Array.isArray(product.care)) {
@@ -162,6 +241,16 @@
         ids.add(product.id);
       }
       products = data;
+      const edits = read(productEditsKey, {});
+      if (edits && typeof edits === 'object' && !Array.isArray(edits)) {
+        for (const product of products) {
+          const edit = edits[product.id];
+          if (!edit || typeof edit !== 'object') continue;
+          if (typeof edit.name === 'string') product.name = edit.name;
+          if (Number.isFinite(edit.price) && edit.price >= 0) product.price = edit.price;
+          if (typeof edit.description === 'string') product.description = edit.description;
+        }
+      }
       bag = bag.filter(item => ids.has(item.id));
       for (const id of favorites) if (!ids.has(id)) favorites.delete(id);
       persist();
@@ -173,6 +262,18 @@
       document.getElementById('retry-products').addEventListener('click', init);
     }
   }
+  window.addEventListener('caavon-products-updated', event => {
+    const edits = event.detail;
+    if (!edits || typeof edits !== 'object' || Array.isArray(edits)) return;
+    for (const product of products) {
+      const edit = edits[product.id];
+      if (!edit || typeof edit !== 'object') continue;
+      if (typeof edit.name === 'string') product.name = edit.name;
+      if (Number.isFinite(edit.price) && edit.price >= 0) product.price = edit.price;
+      if (typeof edit.description === 'string') product.description = edit.description;
+    }
+    render();
+  });
   updateCounts();
   init();
 })();

@@ -1,0 +1,79 @@
+name: CI
+
+# Runs the automated tests on every push and pull request to main and Dev-test.
+on:
+  push:
+    branches: [main, Dev-test]
+  pull_request:
+    branches: [main, Dev-test]
+
+jobs:
+  server-api:
+    name: Server API tests (Express + MongoDB)
+    runs-on: ubuntu-latest
+
+    # A throwaway MongoDB for the tests. No secrets or Atlas access needed.
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --quiet --eval 'db.runCommand({ ping: 1 })'"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    defaults:
+      run:
+        working-directory: server
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: server/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check db.js
+          node --check seed.js
+          node --check ../public/app.js
+
+      - name: Validate products.json
+        run: node -e "const {loadCatalog}=require('./seed'); console.log(loadCatalog().length + ' valid products')"
+
+      - name: Run API tests
+        run: npm test
+        env:
+          MONGODB_URI_TEST: mongodb://localhost:27017/
+
+  mobile:
+    name: Mobile app tests (Expo)
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: mobile
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: mobile/.nvmrc
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run bag tests
+        run: npm test
