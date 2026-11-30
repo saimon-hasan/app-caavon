@@ -173,8 +173,8 @@ npm start --prefix server               # http://localhost:3000
 - [ ] Atlas `caavon-app` password rotated (it was shared during development)
 - [ ] Unused branches deleted (`caavon-storefront`, `feature/fix-web-storefront`, `docs/juliett-runbook`, `feature/kids-clothing-section`, `feature/mongodb-products`)
 - [ ] Unused collaborators removed
-- [x] No secrets in the repository (`.env` is git-ignored)
-- [x] Committed `.DS_Store` files removed
+- [ ] No secrets in the repository (`.env` is git-ignored)
+- [ ] Committed `.DS_Store` files removed
 - [ ] Demo video / screenshots added (optional)
 - [ ] Every team member's individual report linked below
 
