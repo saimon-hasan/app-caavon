@@ -218,6 +218,15 @@
         const data = await response.json();
         if (Array.isArray(data) && data.length) {
           console.info(`Loaded ${data.length} products from the API (MongoDB).`);
+          // Keep newly added Kids demo items visible even if MongoDB has not been reseeded.
+          try {
+            const fallback = await fetch('products.json');
+            if (fallback.ok) {
+              const local = await fallback.json();
+              const ids = new Set(data.map(product => product.id));
+              if (Array.isArray(local)) return [...data, ...local.filter(product => product.gender === 'kids' && !ids.has(product.id))];
+            }
+          } catch { /* Preserve the API catalog if the static file is unavailable. */ }
           return data;
         }
       }
