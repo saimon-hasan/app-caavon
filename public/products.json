@@ -1925,5 +1925,485 @@
       "k1",
       "k2"
     ]
+  },
+  {
+    "id": "k5",
+    "name": "Kids Classic Crewneck Tee",
+    "gender": "kids",
+    "category": "T-shirts",
+    "price": 18,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Classic Crewneck Tee for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k6",
+    "name": "Kids Graphic Tee",
+    "gender": "kids",
+    "category": "T-shirts",
+    "price": 22,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Graphic Tee for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#a52a2a"
+      }
+    ],
+    "images": [
+      "./images/w31.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k7",
+    "name": "Kids Fleece Jogger Set",
+    "gender": "kids",
+    "category": "Sets",
+    "price": 42,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Fleece Jogger Set for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#999999"
+      }
+    ],
+    "images": [
+      "./images/w16.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k8",
+    "name": "Kids Denim Jacket",
+    "gender": "kids",
+    "category": "Outerwear",
+    "price": 45,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Denim Jacket for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Indigo",
+        "hex": "#314b68"
+      }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&w=900&q=85"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k9",
+    "name": "Kids Puffer Jacket",
+    "gender": "kids",
+    "category": "Outerwear",
+    "price": 55,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Puffer Jacket for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#eee5d7"
+      }
+    ],
+    "images": [
+      "./images/w18.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k10",
+    "name": "Kids Oxford Shirt",
+    "gender": "kids",
+    "category": "Shirts",
+    "price": 29,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Oxford Shirt for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k11",
+    "name": "Kids Ribbed Sweater",
+    "gender": "kids",
+    "category": "Knitwear",
+    "price": 32,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Ribbed Sweater for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#d9c7ac"
+      }
+    ],
+    "images": [
+      "./images/w36.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k12",
+    "name": "Kids Classic Hoodie",
+    "gender": "kids",
+    "category": "Knitwear",
+    "price": 34,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Classic Hoodie for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#999999"
+      }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k13",
+    "name": "Kids Everyday Trousers",
+    "gender": "kids",
+    "category": "Pants",
+    "price": 29,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Everyday Trousers for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#444444"
+      }
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1506629082847-11b52e52b1bb?auto=format&fit=crop&w=900&q=85"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k14",
+    "name": "Kids Long Sleeve Top",
+    "gender": "kids",
+    "category": "Tops",
+    "price": 23,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Long Sleeve Top for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#222222"
+      }
+    ],
+    "images": [
+      "./images/w20.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k15",
+    "name": "Kids Party Dress",
+    "gender": "kids",
+    "category": "Dresses",
+    "price": 45,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Party Dress for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Cream",
+        "hex": "#eee5d7"
+      }
+    ],
+    "images": [
+      "./images/w24.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
+  },
+  {
+    "id": "k16",
+    "name": "Kids Lounge Set",
+    "gender": "kids",
+    "category": "Sets",
+    "price": 39,
+    "originalPrice": null,
+    "isNew": true,
+    "isSale": false,
+    "description": "Demo catalog item: Lounge Set for everyday kids styling. Image is illustrative.",
+    "material": "Demo specification: cotton blend",
+    "care": [
+      "Machine wash cold",
+      "Follow garment care label"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#e6c34c"
+      }
+    ],
+    "images": [
+      "./images/w40.jpg"
+    ],
+    "sizes": [
+      "2T",
+      "3T",
+      "4T",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "relatedIds": [
+      "k1",
+      "k2"
+    ]
   }
 ]
