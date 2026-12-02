@@ -6,11 +6,11 @@ I worked on the front end and product catalog, adding products to the Men’s, W
 
 ## Independent learning (4)
 
-I learned how the store’s product data connects to what customers see in each category. I also learned that the project can use a static product catalog for the preview while connecting the product display to the existing API catalog. Writing the README and project plan helped me see how documentation gives a team a shared place to understand the project and organize its work. As a team, we learned that communication about task ownership, deadlines, and dependencies matters just as much as writing code.
+I learned how the store’s product data connects to what customers see in each category. I also learned that the project can use a static product catalog for the preview while connecting the product display to the existing API catalog. Writing the README and project plan helped me see how documentation gives a team a shared place to understand the project and organize its work. As a team, we learned that communication about task ownership, deadlines, and dependencies matters just as much as writing code. We used a WhatsApp group chat, especially over breaks, and scheduled meetings to share progress. Since our schedules often conflicted, we also used our regular class time with Dr. Cumbie once or twice a week when needed to get moving or help a teammate who was stuck.
 
 ## Challenge + response (4)
 
-A challenge was that the Kids page initially showed only the default four products, and some product images were missing. I checked the page and the catalog, then worked on expanding the Kids products, displaying them through the existing catalog flow, and updating image references. We also had coordination challenges: sometimes it was unclear who owned a task, or we needed Saimon to finish a dependent part before the rest of us could continue. Anthony helped keep track of section deadlines and submissions so we could turn in each part on time. I tried to help communicate blockers and bring the team’s expectations closer together.
+A challenge was that the Kids page initially showed only the default four products, and some product images were missing. I checked the page and the catalog, then worked on expanding the Kids products, displaying them through the existing catalog flow, and updating image references. We also had coordination challenges: sometimes it was unclear who owned a task, or we needed Saimon to finish a dependent part before the rest of us could continue. Anthony helped keep track of section deadlines and submissions so we could turn in each part on time. We used WhatsApp and scheduled meetings to keep each other updated, and used class time when we needed to work through blockers together. I tried to help communicate blockers and bring the team’s expectations closer together.
 
 ## Decision + judgment (4)
 
@@ -18,7 +18,7 @@ I added products within the store’s existing Men’s, Women’s, and Kids’ c
 
 ## Experience + reflection (4)
 
-This project helped me understand how my front-end work fit into a larger application and how much teamwork depends on communication. At times, our work pace created stress: Anthony was eager to move to the next deliverable and keep submissions on schedule, while Saimon was sometimes less proactive about moving to the next task. I tried to meet them in the middle by helping communicate what was blocking the team and what needed to be finished so everyone could keep moving. We also had to learn how to work in shared code without undoing or breaking something that was already working. I learned that clear task ownership, communicating dependencies early, and checking changes together can reduce stress and help the whole team.
+This project helped me understand how my front-end work fit into a larger application and how much teamwork depends on communication. At times, our work pace created stress: Anthony was eager to move to the next deliverable and keep submissions on schedule, while Saimon was sometimes less proactive about moving to the next task. I tried to meet them in the middle by helping communicate what was blocking the team and what needed to be finished so everyone could keep moving. WhatsApp, scheduled meetings, and our regular class time gave us ways to share progress and help each other when we were stuck, even with conflicting schedules. We also had to learn how to work in shared code without undoing or breaking something that was already working. I learned that clear task ownership, communicating dependencies early, and checking changes together can reduce stress and help the whole team.
 
 ## AI use
 
@@ -40,7 +40,7 @@ Added and organized products across three ecommerce categories, improved the Kid
 
 ## 30-second explanation
 
-“CAAVON was a team ecommerce project for a clothing store. I worked on the front end by adding products to the Men’s, Women’s, and Kids’ sections, and I created the README and project plan. Saimon led the project and set up MongoDB and GCP; Anthony helped with the UI and login/admin features and kept track of deadlines and submissions. I helped communicate blockers between teammates and learned how to coordinate shared code so we did not break work that was already functioning.”
+“CAAVON was a team ecommerce project for a clothing store. I worked on the front end by adding products to the Men’s, Women’s, and Kids’ sections, and I created the README and project plan. Saimon led the project and set up MongoDB and GCP; Anthony helped with the UI and login/admin features and kept track of deadlines and submissions. We used WhatsApp, scheduled meetings, and class time to share progress and help each other. I learned how to communicate blockers and coordinate shared code so we did not break work that was already functioning.”
 
 ## My role (accurate)
 
